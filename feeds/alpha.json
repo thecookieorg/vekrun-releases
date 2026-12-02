@@ -1,15 +1,15 @@
 {
-  "version": "0.7.20",
-  "notes": "What's new in Vekrun 0.7.20\n\nSetup failures you can act on\n\u2022 When a setup step fails, its error now shows first, even under a long stack trace. Before, a Rails app's error could be cut off, leaving only stack lines.\n\u2022 Vekrun's automatic environment repair gets room to read a file or two before it answers. Before, Claude Code could run out of turns while investigating, and the run stopped for you instead of being repaired.",
-  "pub_date": "2026-12-02T00:40:10Z",
+  "version": "0.7.21",
+  "notes": "What's new in Vekrun 0.7.21\n\nFaster, safer starts\n\u2022 Your project's code is packaged on your Mac while the Work Item's VM boots, instead of after it. Runs on the same project no longer wait for each other while code is sent into a VM.\n\u2022 Spare VMs are booted at the size your project's runs actually use, so a larger project can start in one. The app and the command line can't take or delete the same spare, and a run no longer waits a fixed minute for a spare that's still booting.\n\u2022 `vekrun factory timings <work item> --critical-path` shows where the time went from Start to the agent's first action, step by step.\n\nLive Share\n\u2022 When you switch the shared app or a preview stops, its link goes offline at once and open connections close. A link can never reach another app that later uses the same port.\n\nProof Packs\n\u2022 A Proof Pack now records where the work ran and where it was verified. Older Proof Packs still verify.",
+  "pub_date": "2026-12-02T18:01:22Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeW1MZ21zek0wVHRLaU9LY2cvN1JVdTRFY2krUzY4WU8zTldNeGlRbVRPdml4azA1V2E0S2l6OWFZZWgvc3h6emZzQW8rZmJqMUFaT0syYVZQL2VweGZ3YTduWlA5N2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcxOTcyCWZpbGU6VmVrcnVuLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuMjAKWk5IQlR2NTZHSDlmc3E1R3RkRmtyMTc4THh5cG9naWdod1J5SEpBbCtLLy82YzlIaWQwWW5sQmYwQldGM1lvdFBqd28yd2NOVW92T0FiYjl5TXd2QkE9PQo=",
-      "url": "https://github.com/thecookieorg/vekrun-releases/releases/download/v0.7.20/Vekrun_0.7.20_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeW1MZ21zek0wVHFNckZrRXR4K1RHMzFLNzQ4eWpHSTFnWFRaWkJkRVpTUHBseVVTOXJjbVpXVEpuWVVSVmpHZWF0OWw4MjF2aFl1aUtvdGxYRGJ3eG40TlM3RGpsc1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM0NDYyCWZpbGU6VmVrcnVuLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuMjEKWWdxcDFyazhWMWJ1ZDZLNkFrQ1JML0kyS2JmaEpxT0hTZUxJWWt4L2JZUnhyYkZTUmlESGEyb1g2c1FjdnhXd2VpdXltNUtHcnZvcmZXRVdZNmJOREE9PQo=",
+      "url": "https://github.com/thecookieorg/vekrun-releases/releases/download/v0.7.21/Vekrun_0.7.21_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeW1MZ21zek0wVHZWZk9SbFBqWTZsRERBaTRVbWJHTzlBSHAyanV2N0YwdFVGYS9LaVZNYTZxU29qSkN5YkFRbnJMSGNWaUo3VEk5ZzlWN3hsOWd2MldYWnQyaHpUcnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcxOTk0CWZpbGU6VmVrcnVuLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuMjAKVmcvcVpIblB3NGVXWDU4L0FmUWlKRDVHaXBRVWRlS3dsMXJUOGRndnU3NXV3SWdSdmlXM1ZHakxmTEcyL3BEZCthSHEzR3BweWhBanc2K2RpR0p1Q1E9PQo=",
-      "url": "https://github.com/thecookieorg/vekrun-releases/releases/download/v0.7.20/Vekrun_0.7.20_x86_64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeW1MZ21zek0wVG1iOUdCY0tkV1pZQ28zaFkvbXpEMTlYS0k5RVZJeVM5QXNnZFg3b3VrUmdVWW91UFptMUVNSnFuY25UOUxpWXN4c2xkS1MzUmxqY0RnU2R5c3BsQlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjM0NDU5CWZpbGU6VmVrcnVuLmFwcC50YXIuZ3oJdmVyc2lvbjowLjcuMjEKRHhEUVErZi9kTHZ0c0pLUEtwSHkvZ3F2MlA2TVNHRXVxUXFWZzM2TElxTkI5VVZIazc3TnZFQ3RGTzAyNmNwOW15d2txaUlhaXh1RWo5OFIzTUVzQUE9PQo=",
+      "url": "https://github.com/thecookieorg/vekrun-releases/releases/download/v0.7.21/Vekrun_0.7.21_x86_64.app.tar.gz"
     }
   }
 }
